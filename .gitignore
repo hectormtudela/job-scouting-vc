@@ -1,0 +1,23 @@
+# Datos personales y resultados: se crean en tu ordenador y NUNCA se suben
+app/profile.json
+app/profile.backup.json
+app/profiles/
+app/cv/
+app/data.js
+app/data.antes.js
+app/applications.json
+app/last_urls.json
+app/seen_urls.json
+app/tracker.json
+app/daily_jobs.md
+app/history.json
+app/seen.json
+app/links.json
+app/follow.json
+app/local_companies.json
+app/run_daily.bat
+app/.venv/
+.venv/
+__pycache__/
+*.log
+*.bak
